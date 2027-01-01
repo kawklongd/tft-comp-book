@@ -239,3 +239,104 @@ const OD=[,[100,0,0,0,0],[100,0,0,0,0],[75,25,0,0,0],[55,30,15,0,0],[45,33,20,2,
 const BAG=[,30,25,18,10,9],XP={2:2,3:6,4:10,5:20,6:36,7:60,8:68,9:68};
 // ความเห็นจากเว็บอื่น: [MetaTFT.lol อันดับเฉลี่ย, BunnyMuffins, TFT Academy, TFTactics] ณ 1 ม.ค. 2027
 const SRC={qiyana:[4.13,'S','S','S'],jax:[4.14,'A','A','S'],ashe:[4.15,'A','B','S'],draven:[4.22,'A','S','S'],trick:[4.30,0,0,'A'],kayle:[4.31,'S','A','S'],viego:[4.34,'B','B','A'],jhin:[4.39,'B','B','S'],jinx:[4.40,'A',0,'A'],spark:[4.41,'B','B','A'],vayne:[4.46,'A','A','A'],heart:[4.47,0,'B','A'],malz:[4.50,0,'B','A'],ahri:[4.54,'A','A','A'],beach:[4.56,'B','B','A'],hyper:[4.62,'B','C','A'],aurora:[4.66,'A','A','A'],vlad:[4.66,0,'B',0],yone:[4.69,0,'C','A'],yuumi:[4.70,0,'C',0],xayah:[4.73,'A','B','A'],senna:[4.74,0,'B','A'],bard:[4.75,'B',0,0],jbard:[4.94,0,0,'A'],yasuo:[4.95,0,0,0],kda:[4.98,0,'C',0],ezreal:[5.08,0,'C',0],exayah:[5.08,0,0,0],tf:[5.32,0,0,0],zeri:[5.39,'A','B',0],mel:[5.64,0,0,0],kdahri:[5.74,0,0,'A'],morde:[0,0,'B',0],penta:[0,0,0,'A']};
+// สกิลย่อภาษาไทย (เรียบเรียงเอง)
+const AB=Object.fromEntries(`Elise|กลายร่างเป็นแมงมุม ได้เลือด แล้วยิงใยสตันศัตรูที่ทำดาเมจมากสุด
+Gnar|ตีครบทุก 3 ครั้งขว้างหิน และตีเร็วขึ้น
+Katarina|หมุนฟันศัตรูรอบตัวเป็นเวท แล้วปิดท้ายที่เป้าหมาย
+Kayn|พุ่งฟันเป็นเส้นสั้นๆ ถ้าเป็นแนวหลักของ Heartsteel จะกลายเป็นนักฆ่าเมื่อเลือดลด
+Kennen|ลดดาเมจที่ได้รับ และช็อตศัตรูที่ติดกันทุกวินาที
+Kobuko|ได้เลือดจาก Hype และฮีลตัวเองต่อเนื่อง
+Lillia|ฮีลตัวเอง ฟาดศัตรูรอบตัว และทำให้ตีเบาลง
+Neeko|ปากระดาษสีใส่เป้าหมาย ฆ่าได้แล้วพลังเวทเพิ่มถาวร
+Olaf|ตีแล้วฮีล ใกล้ตายจะฟื้นเต็มและตีเร็ว แต่เลือดสูงสุดค่อยๆ ลด
+Sett|เพิ่มเลือดสูงสุด แล้วชกเป้าหมายสองที
+Taric|ให้โล่ตัวเองกับเพื่อนใกล้ตัวที่บาดเจ็บ
+Varus|ยิงธนูใส่เป้าหมายและตัวที่ติดกัน ทำให้ช้าลง
+Yunara|การโจมตียิงลูกพลังเพิ่มไปจนจบไฟต์
+Ziggs|การโจมตีมีดาเมจเวทเสริม สกิลปาระเบิดโดนเป้าหมายและรอบข้าง
+Zoe|ยิงลูกใส่ศัตรูไกลสุด ดาเมจที่เกินตอนฆ่าจะเด้งไปตัวถัดไป
+Annie|ได้โล่ แล้วพ่นไฟเป็นกรวย เผาและลดการฮีล
+Ashe|ตีเร็วขึ้นหลายนัดติด แต่ละนัดเป็นห่าธนู
+Camille|เป้าหมายตายแล้วเกี่ยวไปตัวถัดไป สกิลเตะกวาดเป็นกรวย
+Ezreal|ยิงมาร์ก แล้วจุดระเบิดโดนศัตรูรอบข้าง
+Gragas|ฮีลทุกวินาทีและตีมีเวทเสริม ยิ่งมี K/DA 3 ดาวยิ่งแรง
+Illaoi|ฮีลตัวเองและฟาดเป็นเส้น ใช้สกิลสะสมชื่อเสียงไปเรื่อยๆ
+Jax|ฟาดเป้าหมาย ฮีล และตีเร็วขึ้น ถ้าเปิด EDM จะยิงลำแสงรอบตัวด้วย
+Karthus|ระเบิดเวทแบบหน่วงเวลา ถ้าเป้าหมายตายจะใช้ซ้ำแบบเบาลง
+Lucian|พุ่งไปช่องใกล้ๆ แล้วยิงสองนัด
+Lulu|สลับระหว่างบัฟการโจมตีให้เพื่อน กับให้โล่เพื่อนพร้อมทำดาเมจ
+Lux|ยิงลำแสงโดนเป้าหมายและอีกตัว ฆ่าได้แล้วได้มานา
+Nasus|วางพื้นที่ที่ฮีลทีมและทำดาเมจศัตรู
+Qiyana|พุ่งฟันเป็นเส้น สีของห่วงเปลี่ยนผลเป็นดาเมจ ฮีล มานา หรือเงิน
+Renata Glasc|ใส่พิษซ้อนบนเป้าหมายและกระจายไปตัวอื่น ช่วยเร่งปลดล็อก Thresh
+Renekton|เพิ่มเลือดสูงสุด แล้วหมุนฟันรอบตัว
+Samira|ยิงรัวใส่เป้าหมาย การติดคริทำให้ศัตรูติด Captivated
+Seraphine|ส่งโน้ตเพลงใส่เป้าหมายต่อเนื่อง ดาวสูงขึ้นโดนหลายตัวขึ้น
+Tristana|ปาระเบิดใส่ 3 ตัวใกล้ๆ ลูกสุดท้ายแรงสุด
+Amumu|ฮีลตัวเองและพันผ้าสตันศัตรูใกล้สุด
+Bard|เรียกมีปทำดาเมจเวท และมีแตรที่ให้มานาเพิ่ม
+Braum|ได้โล่ แล้วทุบสตันศัตรูรอบตัว
+Briar|ฮีล เตะขนมใส่ศัตรูไกลแล้วพุ่งตาม จากนั้นตีเร็วและฟันเป็นวง
+Draven|ขว้างแผ่นเสียง ทิ้งวังวนที่ทำดาเมจไว้
+Ekko|ย้อนดาเมจบางส่วนกลับเป็นเลือด แล้วฟาดเป้าหมาย
+Evelynn|วาร์ปไปหลังเป้าหมาย เลือกเป็นเป้าไม่ได้ชั่วครู่ แล้วฟันครึ่งวงกลม
+Galio|ได้โล่ และสตันศัตรูที่ตีเขาแรงสุด
+K'Sante|ได้โล่ พุ่งชนสตันและผลัก แล้วยั่วศัตรูรอบตัว
+Kai'Sa|ตีครบทุกไม่กี่ครั้งยิงมิสไซล์ สกิลเพิ่มความเร็วโจมตีไปจนจบไฟต์
+Malzahar|ยิงลำแสง แล้วระเบิดเป็นพื้นที่ ลดต้านเวท
+Senna|ยิงและมาร์กเป้าหมาย จุดมาร์กหรือฆ่าตัวที่มาร์กแล้วดาเมจเพิ่ม
+Swain|แปลงร่างปีศาจ ได้เลือด และทำดาเมจรอบตัวทุกวินาที
+Syndra|ตบลูกใส่เป้าหมายแล้วเด้งไปตัวที่มีไอเทมน้อยสุด
+Tibbers|โกรธเมื่อเลือดน้อยหรือ Annie ตาย สกิลให้โล่
+Viego|เรียกดาบเสียบเป้าหมาย ฆ่าครบจำนวนแล้วได้ดาบเพิ่ม
+Ahri|สะสมไฟจิ้งจอกทุกครั้งที่ใช้สกิลแล้วยิงออกไป เต็มแล้วตีเร็วขึ้น
+Alistar|เลือดยิ่งน้อยยิ่งฮีลมาก แล้วทุบให้ศัตรูลอย
+Alune|ส่องไฟใส่เป้าหมาย กระจายดาเมจให้ตัวรอบข้าง
+Aurora|วาร์ปแล้วยิงเป็นเส้น ศัตรูเลือดมากสุด 2 ตัวโดนหนักกว่า
+Garen|ฮีลตัวเอง แล้วปล่อยคลื่นทำดาเมจและทำให้ตีเบาลง
+Graves|ตีเร็วขึ้นและพุ่งยิงเป็นกรวย ฆ่าได้แล้วนัดถัดไปแรงขึ้น
+Jhin|ความเร็วโจมตีกลายเป็นดาเมจ ช่วงท้ายยิงไกลทั้งสนามและทะลุ
+Jinx|ยิงมิสไซล์รัว ยิ่งความเร็วโจมตีสูงยิ่งได้หลายลูก
+Kayle|การโจมตีมีเวทเสริม สกิลเรียกดาบตกใส่เป้าหมาย
+Leona|ได้โล่ และยิงลำแสงใส่ศัตรูใกล้ๆ ลดต้านเวท
+Locke|การโจมตีมาร์กศัตรู สกิลปาตะปูแล้ววาร์ปเข้าหา
+Mel|ยิงมิสไซล์กระจายใส่ตัวใกล้สุด ดาเมจเพิ่มขึ้นเรื่อยๆ
+Shyvana|ได้โล่ และกลายเป็นมังกรเมื่อเลือดน้อย
+Thresh|ฮีลตัวเองและดูดเลือดสูงสุดของศัตรูรอบตัว
+Vayne|กลิ้งเมื่อใช้สกิลหรือโดนตี และการโจมตีมีดาเมจจริงเพิ่ม
+Wukong|ฮีล แล้วส่งร่างแยกไปขโมยเกราะกับต้านเวท
+Xayah|เรียกขนนกพุ่งใส่เป้าหมายและลดเกราะ
+Yasuo|พุ่งแทงเป็นเส้น ทุกครั้งที่ 3 งัดเป้าหมายลอยแล้วฟาดลง
+Yone|ฟันเป้าหมายกับตัวรอบข้าง แล้วปิดด้วยฟันใหญ่
+Yorick|ฮีล และสร้างพื้นที่ทำดาเมจ ท้ายสกิลทำให้ช้า
+Yuumi|ปาแผ่นเสียงซ้อนบนเป้าหมาย ลดต้านเวท ซ้อนครบแล้วล้มทับ
+Zac|ชาร์จพร้อมฮีล แล้วกระโดดทับให้ศัตรูลอย
+Akali K/DA|ไถสเก็ตผ่านแนวศัตรูที่ยาวสุด ตัวที่โดนพ่นสีรับดาเมจเพิ่ม
+Akali TD|ฟันเป้าหมายโดยรับดาเมจน้อยลง แล้ววาร์ประเบิดรอบตัว
+Aphelios|ตีแล้วได้จักร สกิลยิงกระสุนแตกทะลุและตีเร็วขึ้น
+Dr. Mundo|เลือดสูงสุดมากพอแล้วตีมีเวทเสริม สกิลฮีลและทำดาเมจรอบตัว
+Gwen|พุ่งสลับเป้าหมาย สกิลตัดเป็นเส้นทะลุศัตรู
+Janna|ยิงมังกรใส่ศัตรูใกล้ๆ ช่วงท้ายเรียกพายุโดนทั้งสนาม
+Lee Sin|ปล่อยคอมโบที่ยาวขึ้นทุกครั้ง มีดาเมจจริงเสริม
+Miss Fortune|ยิงพินบอลเด้งไปมาระหว่างศัตรู
+Mordekaiser|ลดดาเมจที่ได้รับ แล้วเรียกกรงเล็บดึงศัตรูเข้ามา
+Nidalee|ร่างเสือกระโจนใส่ศัตรู ร่างคนฮีลและขว้างหอก
+Nunu|กลิ้งบอลดิสโก้ทับศัตรู ใช้สกิลแต่ละครั้งบอลใหญ่ขึ้น
+Pyke|ประหารศัตรูเลือดน้อย สกิลแทงเป็นรูปตัว X
+Rell|ให้โล่ตัวเองและเรียกลำโพง เลือดน้อยแล้วขึ้นม้าและฟื้นเต็ม
+Taliyah|ปาหินใส่เป้าหมาย ทุกครั้งที่ 3 โต้คลื่นเป็นเส้นให้ศัตรูลอย
+Teemo|การโจมตีติดพิษ ตัวที่ตายกลายเป็นซอมบี้ระเบิด
+Twisted Fate|ตี 5 ครั้งถัดไปเป็นไพ่เร็วโดน 3 ตัว และได้ไพ่รางวัลต้นไฟต์
+Vi|เรียกกำปั้นยักษ์ให้โล่ทีม แล้วทุบเป้าหมายรัว
+Vladimir|ดูดเลือดตัวใกล้สุด และมีโคมไฟทำดาเมจทั้งสนามเป็นช่วง
+Zeri|พุ่งไปรอบสนามพร้อมยิงเลเซอร์ที่ทะลุเกราะบางส่วน
+Baron Nashor|เรียกวงออร์เคสตราและ Riff Herald ออกมาช่วยตี
+Rakan|พุ่งเข้าหาศัตรูและปล่อยขนนกเวท ตัวหลักทำให้ศัตรูลอย
+Smeech|สะสมจังหวะจากการตี สกิลได้โล่และฟาดแรงตามจังหวะ
+Sona|โจมตีปกติไม่ได้ แต่ทำดาเมจและให้โล่เป็นช่วง สกิลสตันศัตรูทั้งสนาม`.split('\n').map(l=>l.split('|')));
+// ออกเมนต์: เทียร์จาก TFT Analytics (คำอธิบายไทยและรูปโหลดจาก Riot ตอนเปิดหน้า)
+const AGT={P:{S:"Pain into Passion|Baron's Lair|Bronze For Life II|Prismatic Ticket|Hold the Line|The Trait Tree|The Trait Tree+|Three Steps Ahead",A:"Golden Gamble|Golden Gamble+|Golden Gamble++|Shopping Spree|Swiftstriker Crown|Worth the Wait II|Expected Unexpectedness|Component Quest|Buried Treasures III|Mad Science|Sword Overflow|Pandora's Items III|Shimmerscale Essence|Prismatic Destiny+|Wand Overflow|TONS of Stats!|Commerce Core|Invested++|Trait Ladder|Management Track|One Buff Two Buff|Renegade Crown|Renegade Circlet|Nesting Anvils|Nesting Anvils+|Call To Chaos",B:"Retribution|We Stick Together|Comeback Story|Giant and Mighty|Verticality III|Illbeats Crown|Illbeats Circlet|Money Monsoon|Star of the Show|Forged In Strength|Deadlier Caps|Heartsteel Crown|Cheat Code III|Band of Thieves II+|Band of Thieves II++|Radiant Rascal|Radiant Relics|Belt Overflow|Classical Crown|Cloning|Choreographer Circlet|Min-Max|Jeweled Lotus II|Pentakill Crown|Beach Pop Crown|Hitmaker Crown|Soul Awakening|Pyramid Scheme|Hedge Fund|Tactician's Kitchen|Supercombobulator|Booster Box|Sweet Treats|Royalties|True Damage Crown|Strange Duet III|Urf's Grab Bag|Living Forge|Duplicator Deal|Deadlier Blades|Management Track+|Lucky Gloves|Lucky Gloves+",C:"The Golden Egg|Swiftstriker Circlet|Slayer Crown|Slayer Circlet|Jazz Crown|Jazz Circlet|Upward Mobility|Birthday Present|Flexible|Going Long|Unearthed Treasure|Heartsteel Prismatic Tour+|Heartsteel Prismatic Tour|Heartsteel Circlet|Band of Thieves II|Ionic Spark Prismatic Tour+|Ionic Spark Prismatic Tour|Ionic Spark Crown|Ionic Spark Circlet|K/DA Prismatic Tour|K/DA Prismatic Tour+|K/DA Crown|K/DA Circlet|Classical Circlet|Choreographer Crown|Cursed Crown|Luxury Subscription|Pentakill Prismatic Tour+|Pentakill Prismatic Tour|Pentakill Circlet|Beach Pop Circlet|Prismatic Destiny|Hitmaker Circlet|Rock Crown|Rock Circlet|Celestial Blessing III|Level Up!|Arcanist Crown|Arcanist Circlet|Build A Bud|True Damage Prismatic Tour|True Damage Circlet|Investment Strategy II|Invested+|The Immortal Journey"},
+G:{S:"High Rolling|Epic Rolldown|Blind Box II|All That Shimmers|Promised Protection|Calculated Loss",A:"Knowledge Download II|Explosive Growth|Explosive Growth+|Slammin'+|Death by a Thousand Cuts|Aim High|Big Grab Bag|Magic Roll|Frontline Foundation|Woven Magic|Light up the Sky|Cry Me A River|All That Shimmers+|Chalice of Power|Glass Cannon II|Patient Study|Cheat Code II|Heroic Grab Bag|Heroic Grab Bag+|Heroic Grab Bag++|Spirit Of Redemption|Exclusive Customization|Replication|Swordsmith II|Salvage Bin|Salvage Bin+|Rare Collection|Submit to the Pit|Cybernetic Uplink|Staffsmith II|Booster Pack|Booster Pack+|Booster Pack++|Portable Forge|Trade Sector|The Drop II|Solo Plate|Spreading Roots|Advanced Loan|Time Skip|Cluttered Mind|Duo Queue",B:"Gold Destiny|Gold Destiny+|Plot Armor|Slammin'|Backline Blueprint|Challenger's Grace|Max Build|Worth the Wait|Solo Leveling|Cognitive Overload|Bronze For Life|Lifeguard on Duty|Verticality II|Fighter Flight II|Infinity Protection|Electrocharge II|Espresso|Makeshift Armor II|Group Hug II|Speedy Double Kill|Our Hearts Aligned|Reunion Show II|Beltsmith II|Bodyguard Training|Caretaker's Favor|Malicious Monetization|Seraphim's Staff|Jeweled Lotus|Battle of the Bands|Pandora's Items II|Pandora's Items II+|Pandora's Items II++|Money Hungry|Money Hungry+|Stakeholder Management|Stakeholder Management+|Know Your Enemy|Randuin's Omen|Warpath|Cooking Pot|Celestial Blessing II|Capital Gains II|Cybernetic Implants|Armed and Generous|Construct a Companion|Big Solo|Trade Sector+|Immortalized in Theater|Tons of Stats!|Strange Duet II|It's Me, Baby|Arcane Viktor-y|NO SCOUT NO PIVOT|Running Wild|Gathering Storm|Gilded Steel|Spreading Roots+|Epoch|Epoch+|Advanced Loan+|Ascension|Zeke's Herald|Zz'Rot Portal|Heart of Steel|Double Trouble|Legion Of Threes|Bonus Gifts|Bonus Gifts+|Champion Airdrop|Good FOURtune|Healing Orbs II|Dig on This",C:"100% Chance of Slay|The Golden Dragon|Pilfer|Dance Party|Birthday Reunion|Hustler|Sacrificial Dummy|Rock All Nite|Small Squad|Clockwork Accelerator|Stats On Stats II|Piñata|Forever Burning Brighter|Hard Bargain|Tibbers! I Can't See the Stage|U.R.F|Investment Strategy|Clear Mind|Armor Stand|reroll.exe|Deathbringer|Late Game Scaling|Early Learnings"},
+V:{S:"World Tour|Cheat Code|The Tower|Patience Is A Virtue|The Drop|Twin Guardians",A:"Flowing Tears|Component Buffet|Knowledge Download|Carve a Path|Stand United|Boxing Lessons|Rolling For Days|Electrocharge|Item Grab Bag|Silver Destiny|Silver Destiny+|Silver Destiny++|Slice of Life|Beltsmith|Kingslayer|Crit Rune+|Swordsmith|Slightly Magic Roll|Iron Assets|Bundle o' Shrooms|Marksman Apprentice|Caster Apprentice|Capital Gains|Staffsmith|Tank Apprentice|Missed Connections|Small Grab Bag|Backup Bows|Champ Delivery+|Champ Delivery++|Feeling Lucky+",B:"3/4 Time|4/4 Time|Cognitive Tax|Cognitive Tax+|Branching Out|Branching Out+|Verticality|Fighter Flight|Fighter Apprentice|Team Building|Crafted Crafting|He's Electric|Recombobulator|Makeshift Armor|Silver Spoon|Future Focused|Augmented Power|Young and Wild and Free|Blind Box|Group Hug|Glass Cannon|Forge A Friend|Loaded Dice|Band of Thieves|Kick Start|Reunion Show|Good For Something|Expedition|Caretaker's Ally|Dummify|Partial Ascension|Find Your Center|Latent Forge|Focused Fire|Pandora's Items|Pandora's Bench|Celestial Blessing|Quick Streaks|Keeping Tempo|Strange Duet|Called Shot|Extra Buckles|Late Game Specialist|Champ Delivery|Healing Orbs",C:"Axe Crescendo|One Twos Three|One, Two, Five!|Dancin' n' Prancin'|Bite Marks|Corrosion|Stats On Stats|Punch Line"}};
+// ออกเมนต์ที่ไกด์ BunnyMuffins แนะนำรายคอมป์ และสัดส่วนที่ควรหยิบ
+const AGC={qiyana:["High Rolling|All That Shimmers","ไอเทม 1-2 ต่อสู้ 1-2 เงิน 1"],kayle:["Death by a Thousand Cuts","ไอเทม 1 เงิน 1 ต่อสู้ 1"],jax:["","ไอเทม 1-2 เงิน 1-2 ต่อสู้ 1 ถ้าได้อาร์ติแฟกต์ให้ Jax หรือ Seraphine จะดีมาก"],draven:["Sword Overflow","ไอเทม 1-2 เงิน 1 ต่อสู้ 1"],aurora:["Promised Protection","เงิน 1 ไอเทม 1-2 ต่อสู้ 1"],vayne:["Royalties","ไอเทม 2-3 เงิน 1 ต่อสู้ 1"],ahri:["","ไอเทม 1-3 เงิน 1 ต่อสู้ 1"],ashe:["All That Shimmers|Death by a Thousand Cuts","ไอเทม 1-2 เงิน 1 ต่อสู้ 1"],jinx:["Bodyguard Training","ไอเทม 1-2 ต่อสู้ 1 เงินไม่เกิน 1"],zeri:["Level Up!","เงิน 1-2 ไอเทม 1 ต่อสู้ 1"],xayah:["Promised Protection|Frontline Foundation","เงิน 1-2 ไอเทม 1-2 ต่อสู้ 1"],viego:["All That Shimmers","ไอเทม 1-2 เงิน 1 ต่อสู้ 1"],beach:["Beach Pop Crown|Beach Pop Circlet","ตราเทรต 1 ไอเทม 1-2 เงิน 1"],jhin:["Bodyguard Training|Spirit Of Redemption","ไอเทม 1-2 ต่อสู้ 1-2 เงิน 1"],hyper:["reroll.exe","ไอเทม 1-2 ต่อสู้ 1-2 เงิน 1"],spark:["Ionic Spark Prismatic Tour","ต่อสู้ 1-2 ไอเทม 1 เงิน 1"]};
