@@ -9,3 +9,5 @@
 เปิดดูในเครื่อง: `python3 -m http.server` แล้วเข้า http://localhost:8000
 
 รูปตัวละครและไอเทมโหลดจาก Riot Data Dragon เว็บนี้ไม่ได้รับการรับรองจาก Riot Games
+
+เว็บจริง: https://kawklongd.github.io/tft-comp-book/ (GitHub Pages อัปเดตเองเมื่อ push เข้า main)
