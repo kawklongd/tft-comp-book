@@ -1,5 +1,5 @@
 // แคชตัวแอปให้เปิดได้ตอนไม่มีเน็ต: ตัวแอปดึงของใหม่ก่อน รูปใช้ของที่แคชไว้ก่อน
-const V='tft-3',APP=['./','index.html','app.js','data.js','icon.svg','manifest.webmanifest'];
+const V='tft-4',APP=['./','index.html','app.js','data.js','icon.svg','manifest.webmanifest'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(APP)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V&&x!=='img').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);
